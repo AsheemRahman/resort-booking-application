@@ -37,7 +37,7 @@ mongoDB();
 
 //---------------------------- routes --------------------------
 
-app.use("/api/booking", bookingRouter);
+app.use("/api/bookings", bookingRouter);
 
 
 //----------------------- Server listening -----------------------

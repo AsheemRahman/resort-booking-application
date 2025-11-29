@@ -1,4 +1,4 @@
-const BOOKING = "/booking";
+const BOOKING = "/bookings";
 
 
 export { BOOKING };
